@@ -107,7 +107,7 @@ Accepted contributions to independent upstream projects:
 | Project | Focus | Public evidence / status |
 |---|---|---|
 | [HALO Control](https://github.com/RaulMermans/AMD-HALO-Control) | Local AI compute control plane, inference admission, model routing and resource governance | [Public architecture and physical pilot evidence](https://github.com/RaulMermans/AMD-HALO-Control/blob/main/docs/PROJECT_PROFILE.md) · Private implementation |
-| [Virtual Insanity](https://github.com/RaulMermans/virtual-insanity) | Bounded LangGraph agent runtime, local Ollama inference, isolated workspaces and allowlisted programmatic tools | Early open-source development · Browser and visual desktop adapters planned |
+| [Virtual Insanity](https://github.com/RaulMermans/virtual-insanity) | Bounded LangGraph agent runtime, local Ollama inference, isolated workspaces and allowlisted programmatic tools | Early public development · License approval pending · Browser and visual desktop adapters planned |
 | [IRIS OS](https://github.com/RaulMermans/IRIS-OS) | Personal AI environment for context, memory, specialist-agent coordination and controlled actions | Public architecture edition · Private implementation |
 | Open VS Code Agent | Local coding agent, open-weight models, tool boundaries and reproducible evaluation | Private implementation · No public code link |
 
