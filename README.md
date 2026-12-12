@@ -1,9 +1,8 @@
-
 <div align="center">
 
   <img src="./hero.gif" alt="Raúl Mermans — AI Engineer. Intelligence, Engineered. An animated constellation of connected systems." width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3400&amp;pause=1100&amp;color=7CE6E4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=APPLIED+AI+ENGINEER+%2F%2F+AGENT+SYSTEMS%3BAI+RELIABILITY+%2F%2F+EVALUATION%3BFROM+BUSINESS+PROBLEMS+TO+WORKING+SOFTWARE" alt="Applied AI Engineer, AI Agents, Developer Infrastructure" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3400&amp;pause=1100&amp;color=7CE6E4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=APPLIED+AI+ENGINEER+%2F%2F+AGENT+SYSTEMS%3BDATA+ENGINEERING+%2F%2F+DECISION+INTELLIGENCE%3BFROM+BUSINESS+PROBLEMS+TO+WORKING+SOFTWARE" alt="Applied AI Engineer, Agent Systems, Data Engineering and Decision Intelligence" />
 
   <p>
     <a href="https://www.raulmermans.com/en/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
@@ -15,96 +14,136 @@
 
 ### About
 
-I'm an **Applied AI Engineer** building reliable AI agents, developer tools, and full-stack software for real operational problems.
+I'm an **Applied AI Engineer** working at the intersection of software engineering, data and business operations.
 
-My work combines **Python and TypeScript engineering with product thinking and commercial experience**. I build internal software and decision-support workflows, and independently develop agent infrastructure focused on execution, evaluation, and failure recovery.
-
-I care about the entire engineering process: understanding the problem, implementing the system, testing its behavior, and being clear about what the evidence does—and doesn't—prove.
+I build internal applications and automation workflows, and independently develop AI agents, developer infrastructure, data products and decision-support systems. My background in business administration and ongoing Master's in Big Data inform how I approach technical problems: understand the operational need, design the right solution, implement it, and verify the outcome.
 
 **Build the system. Test the behavior. Show the evidence.**
 
+I am particularly interested in Applied AI, Forward Deployed Engineering, AI Solutions Engineering and Data Engineering — roles that connect technical execution with real business problems.
+
 ---
 
-### Selected work
+### Selected engineering projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/RaulMermans/Reeprov">Reeprov ↗</a></strong><br/>
-<strong>Reproduce the failure. Prove the fix.</strong><br/><br/>
-Local-first agent debugging infrastructure for execution capture, offline replay, causal comparison, and CI regression checks. Built with TypeScript and Python client SDKs.<br/><br/>
-<sub>Agent reliability · TypeScript + Python · Public beta</sub>
+<strong>Agent reliability & developer infrastructure</strong><br/><br/>
+Capture agent executions, replay recorded boundaries, investigate divergences and qualify fixes through regression tests.<br/><br/>
+<sub>TypeScript · Python · OpenTelemetry · Public beta</sub><br/>
+<sub><a href="https://reeprov-474583663492.europe-southwest1.run.app/dashboard">Live demo</a> · <a href="https://www.npmjs.com/package/@reeprov/client">npm SDK</a></sub>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/RaulMermans/Open_VS_Code">Open VS Code Agent ↗</a></strong><br/>
-<strong>Measure the agent, not just the demo.</strong><br/><br/>
-Local coding agent with open-weight models, bounded tools, and reproducible evaluation. Improved from 9/24 to 18/24 successful tasks on a documented read-only benchmark; desktop validation continues.<br/><br/>
-<sub>TypeScript · Qwen · Local inference · Active development</sub>
+<strong><a href="https://github.com/RaulMermans/cortex-aion">Cortex Aion ↗</a></strong><br/>
+<strong>Enterprise data engineering &amp; semantic analytics</strong><br/><br/>
+Azure Databricks lakehouse and business investigation workspace. Documented historical run: 105,275 source transaction lines, 13 Delta tables, 5/5 quality checks; DocumentDB incident publishing tested in Azure.<br/><br/>
+<sub>Azure · PySpark · Spark SQL · Delta Lake · DocumentDB</sub><br/>
+<sub><a href="https://github.com/RaulMermans/cortex-aion/blob/main/README.md">Evidence &amp; scope</a> · Cloud-to-app integration in progress</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/RaulMermans/OpsTwin">OpsTwin ↗</a></strong><br/>
-<strong>Test operational changes before rollout.</strong><br/><br/>
-Deployed decision-support software comparing staffing and service-workflow scenarios through paired simulations, explicit constraints, and uncertainty-aware results.<br/><br/>
-<sub>Next.js · FastAPI · SimPy · <a href="https://ops-twin.vercel.app">Live demo</a></sub>
+<strong><a href="https://github.com/RaulMermans/applied-ai-operations">AAO — Applied AI Operations ↗</a></strong><br/>
+<strong>Governed AI workflow execution</strong><br/><br/>
+TypeScript framework with durable runs, human approvals, tool authorization, recovery and audit evidence; delivered through an SDK, CLI and Studio.<br/><br/>
+<sub>TypeScript · Node.js · Workflow orchestration · CI/CD</sub><br/>
+<sub><a href="https://github.com/RaulMermans/applied-ai-operations/blob/main/ARCHITECTURE.md">Architecture</a> · Open source</sub>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/RaulMermans/Eyes-Without-A-Face">Eyes Without a Face ↗</a></strong><br/>
-<strong>Integrate without exposing private data.</strong><br/><br/>
-Privacy-aware integration builder using on-device analysis and fictional data stand-ins for cloud-assisted field mappings. Real records stay local during validation and export.<br/><br/>
-<sub>Hybrid AI · Gemini · Firebase · Assisted mapper · <a href="https://eyes-without-a-face-b7281.web.app">Demo</a></sub>
+<strong><a href="https://github.com/RaulMermans/OpsTwin">OpsTwin ↗</a></strong><br/>
+<strong>Decision intelligence &amp; operational simulation</strong><br/><br/>
+Compare staffing and process changes using paired discrete-event simulations, uncertainty estimates and explicit assumptions. Includes a Jira Forge integration.<br/><br/>
+<sub>Python · FastAPI · SimPy · Next.js · Jira Forge</sub><br/>
+<sub><a href="https://ops-twin.vercel.app">Live demo</a> · Deployed decision-support prototype</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/RaulMermans/moody-blues">Moody Blues ↗</a></strong><br/>
-<strong>Verify what an AI agent actually did.</strong><br/><br/>
-Fault-injection testbed for AI agents, comparing reported outcomes against independently inspected state. Reproduced 28/28 documented failures on scripted targets.<br/><br/>
-<sub>Python · Docker · Agent testing · Developer alpha</sub>
+<strong>Agent evaluation &amp; fault injection</strong><br/><br/>
+Test agent behavior against controlled tool failures and independently inspected system state. Documented reproduction of 28/28 scripted failure cases.<br/><br/>
+<sub>Python · Docker · Evaluation · Developer alpha</sub><br/>
+<sub><a href="https://github.com/RaulMermans/moody-blues#evaluation-and-benchmarks">Evaluation evidence</a></sub>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/RaulMermans/AETHRA">AETHRA · NASA Space Apps ↗</a></strong><br/>
-<strong>Earth data. Testable insights. Clear limits.</strong><br/><br/>
-Team-built NASA Space Apps 2026 project turning Earth data into testable climate trends. Contributed Python analysis, evidence cards, interactive mapping, and release validation.<br/><br/>
-<sub>NASA Space Apps 2026 · Python · CesiumJS · <a href="https://nasa-project-spain.vercel.app/explore">Live app</a></sub>
+<strong><a href="https://github.com/RaulMermans/Eyes-Without-A-Face">Eyes Without a Face ↗</a></strong><br/>
+<strong>Privacy-aware AI integrations</strong><br/><br/>
+Build reviewable field mappings with on-device analysis, synthetic stand-ins for private records and cloud-assisted suggestions. Validate and export locally.<br/><br/>
+<sub>Gemini Nano · Firebase AI Logic · Hybrid AI</sub><br/>
+<sub><a href="https://eyes-without-a-face-b7281.web.app">Live demo</a> · Assisted mapper</sub>
 </td>
 </tr>
-</table>>
-
----
-
-### Engineering in progress
-
-- **[IRIS OS](https://github.com/RaulMermans/IRIS-OS)** — Experimental personal AI environment for specialist-agent orchestration, context, memory, and controlled execution. Public repository documents the architecture.
-- **[HALO Control](https://github.com/RaulMermans/AMD-HALO-Control)** — Local-first AI compute control plane. Operator-supervised inference admission and governed 4B/14B-class runtime lifecycle physically exercised on AMD Halo (November 2026). [Public acceptance evidence](https://github.com/RaulMermans/AMD-HALO-Control/blob/main/docs/PHYSICAL_ACCEPTANCE_2026-11-22.md); private implementation, single-host pilot—not production certification.
-- **[AAO / Applied AI Operations](https://github.com/RaulMermans/applied-ai-operations)** — Reusable infrastructure for AI workflow controls, approvals, integrations, and execution governance.
-
-### Beyond AI infrastructure
-
-**[Cultural Elasticity](https://github.com/RaulMermans/cultural-elasticity)** · **[BI Notebook Lab](https://github.com/RaulMermans/bi-notebook-lab)** ([Demo](https://raulmermans.github.io/bi-notebook-lab/)) · **[DemandOS](https://github.com/RaulMermans/demand-OS)** · **[Relay](https://github.com/RaulMermans/Relay)** · **[DataBrief AI](https://github.com/RaulMermans/DataBrief-AI)** · **[SearchSignal](https://github.com/RaulMermans/SearchSignal)** · **[Website Audit Agent](https://github.com/RaulMermans/website-auditor)**
-
-Additional work across analytics, simulation, automation, learning tools, and commercial decision-making. BI Notebook Lab includes an executable DAX learning engine with documented test coverage and conformance cases.
+</table>
 
 ---
 
 ### Open-source contributions
 
+Accepted contributions to independent upstream projects:
+
 | Project | Contribution | Result |
 |---|---|---|
-| [Lemonade](https://github.com/lemonade-sdk/lemonade/pull/3684) | Reject invalid backend-specific configuration keys | **Merged** |
+| [Lemonade](https://github.com/lemonade-sdk/lemonade/pull/3684) | Backend-specific configuration validation | **Merged** |
 | [OpenLIT](https://github.com/openlit/openlit/pull/1667) | LangGraph memory connector | **Merged** |
-| [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pull/200) | Fix degenerate empty-string grader matches | **Merged** |
+| [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pull/200) | Fix degenerate empty-string evaluation grader matches | **Merged** |
 
 ---
 
-### Technical stack
+### Data, analytics & decision systems
+
+| Project | What it demonstrates | Evidence |
+|---|---|---|
+| [DemandOS](https://github.com/RaulMermans/demand-OS) | Commerce ingestion, leakage-safe feature engineering, ML forecasting, backtesting and inventory-risk scoring | [Deployed MVP](https://demand-os-three.vercel.app/) · Synthetic data |
+| [BI Notebook Lab](https://github.com/RaulMermans/bi-notebook-lab) | Semantic modelling, DAX expression evaluation, filter context and execution-based exercises | [Live demo](https://raulmermans.github.io/bi-notebook-lab/) · 1,024 documented passing tests · 82/83 hand-verified conformance cases |
+| [Relay](https://github.com/RaulMermans/Relay) | Multi-source CSV normalization, data quality, KPI provenance and deterministic reporting across Shopify, Meta Ads and Google Ads | Public code · Protected private-beta deployment |
+| [AETHRA](https://github.com/RaulMermans/AETHRA) | Team-built Earth-data analysis, evidence cards, interactive geospatial visualization and release validation | [Live app](https://nasa-project-spain.vercel.app/explore) · NASA Space Apps 2026 |
+
+---
+
+### Advanced engineering projects
+
+| Project | Focus | Public evidence / status |
+|---|---|---|
+| [HALO Control](https://github.com/RaulMermans/AMD-HALO-Control) | Local AI compute control plane, inference admission, model routing and resource governance | [Public architecture and physical pilot evidence](https://github.com/RaulMermans/AMD-HALO-Control/blob/main/docs/PROJECT_PROFILE.md) · Private implementation |
+| [Virtual Insanity](https://github.com/RaulMermans/virtual-insanity) | Bounded LangGraph agent runtime, local Ollama inference, isolated workspaces and allowlisted programmatic tools | Early open-source development · Browser and visual desktop adapters planned |
+| [IRIS OS](https://github.com/RaulMermans/IRIS-OS) | Personal AI environment for context, memory, specialist-agent coordination and controlled actions | Public architecture edition · Private implementation |
+| Open VS Code Agent | Local coding agent, open-weight models, tool boundaries and reproducible evaluation | Private implementation · No public code link |
+
+These are independent projects. Public architecture editions deliberately exclude private data, configuration and implementation details.
+
+---
+
+### Technical capabilities
+
+| Area | Technologies & practices |
+|---|---|
+| **Applied AI & agents** | LangGraph, LLM tool execution, Ollama, MCP, OpenTelemetry, agent evaluation, replay, human-in-the-loop workflows |
+| **Data engineering & analytics** | SQL, PySpark, Spark SQL, Azure Databricks, ADLS Gen2, Delta Lake, Unity Catalog, Azure DocumentDB, PostgreSQL, data quality, lineage, semantic modelling, DAX |
+| **Software & integrations** | Python, TypeScript, React, Next.js, Node.js, FastAPI, Django, REST APIs, SDKs, CLIs |
+| **Cloud & delivery** | Azure, Google Cloud Run, Firebase, Vercel, Docker, GitHub Actions, CI/CD |
+| **Testing & reliability** | Pytest, Vitest, Playwright, integration tests, regression gates, benchmark design, fault injection |
+| **Decision science** | Forecasting, backtesting, discrete-event simulation, uncertainty analysis, KPI design |
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,nodejs,fastapi,postgres,sqlite,docker,git,githubactions,vercel&amp;perline=12" alt="TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, SQLite, Docker, Git, GitHub Actions, Vercel" />
+  <img src="https://skillicons.dev/icons?i=py,ts,azure,postgres,react,nextjs,nodejs,fastapi,django,docker,githubactions,git&amp;perline=12" alt="Python, TypeScript, Azure, PostgreSQL, React, Next.js, Node.js, FastAPI, Django, Docker, GitHub Actions, Git" />
 </div>
 
-<p align="center"><sub>AI agents · Agent evaluation & observability · MCP · Local inference / Ollama · Tool execution · Pytest · Playwright · Vitest · SimPy · DAX</sub></p>
+---
+
+### Hackathons & external recognition
+
+| Event | Project |
+|---|---|
+| **NASA International Space Apps Challenge 2026** | [AETHRA](https://github.com/RaulMermans/AETHRA) · Team contribution · Galactic Problem Solver certificate |
+| **Vultr Agent Rush** | [Moody Blues](https://github.com/RaulMermans/moody-blues) · Agent reliability and fault injection |
+| **Atlassian Codegeist 2026** | [OpsTwin for Jira](https://github.com/RaulMermans/OpsTwin) · Operational simulation with Forge integration |
+| **Build Hybrid AI 2026** | [Eyes Without a Face](https://github.com/RaulMermans/Eyes-Without-A-Face) · Privacy-aware hybrid AI |
+
+### Additional work
+
+[DataBrief AI](https://github.com/RaulMermans/DataBrief-AI) · [SearchSignal](https://github.com/RaulMermans/SearchSignal) · [Website Audit Agent](https://github.com/RaulMermans/website-auditor) · [Cultural Elasticity](https://github.com/RaulMermans/cultural-elasticity)
 
 ---
 
@@ -115,8 +154,6 @@ Additional work across analytics, simulation, automation, learning tools, and co
 </div>
 
 <sub>Regenerated daily from GitHub contribution data. External pull-request milestones are verified historical merges.</sub>
-
-**Upstream contributions:** [Lemonade ↗](https://github.com/lemonade-sdk/lemonade/pull/3684) · [OpenLIT ↗](https://github.com/openlit/openlit/pull/1667) · [OpenJudge ↗](https://github.com/agentscope-ai/OpenJudge/pull/200)
 
 ---
 
