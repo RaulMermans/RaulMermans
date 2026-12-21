@@ -1,21 +1,59 @@
-# Raúl Mermans
+<div align="center">
 
-**Applied AI Engineer · Agent Systems · Data Engineering**
+  <img src="./hero.gif" alt="Raúl Mermans — AI Engineer. Intelligence, Engineered. An animated constellation of connected systems." width="100%" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3400&amp;pause=1100&amp;color=7CE6E4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=APPLIED+AI+ENGINEER+%2F%2F+AGENT+SYSTEMS%3BDATA+ENGINEERING+%2F%2F+DECISION+INTELLIGENCE%3BLOCAL+INFERENCE+%2F%2F+GOVERNED+EXECUTION" alt="Applied AI Engineer, Agent Systems, Data Engineering and Decision Intelligence" />
+
+  <p>
+    <a href="https://www.raulmermans.com/en/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/raulmermans/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/RaulMermans?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-1D2C4A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="All repositories" /></a>
+  </p>
+
+</div>
 
 I design and build AI infrastructure, governed agent systems and data platforms. My work focuses on reliable execution, observable behavior, local inference and evidence-backed decision-making.
 
-[Portfolio](https://www.raulmermans.com/en/) · [LinkedIn](https://www.linkedin.com/in/raulmermans/)
-
 ## Selected projects
 
-| Project | Engineering focus | Status and evidence |
-|---|---|---|
-| **[Reeprov](https://github.com/RaulMermans/Reeprov)** | Agent execution capture, boundary replay, divergence analysis and regression testing. | Public beta · [Studio](https://reeprov-474583663492.europe-southwest1.run.app/dashboard) · [npm SDK](https://www.npmjs.com/package/@reeprov/client) |
-| **[AAO](https://github.com/RaulMermans/applied-ai-operations)** | Governed AI workflows with durable execution, tool authorization, human approvals and audit evidence. | Open source · [Studio](https://applied-ai-operations-870674884609.europe-southwest1.run.app/studio) · [Alpha release](https://github.com/RaulMermans/applied-ai-operations/releases/tag/v0.1.0-alpha.9) |
-| **[Cortex Aion](https://github.com/RaulMermans/cortex-aion)** | Azure-native lakehouse, semantic analytics and evidence-linked business investigations. | Active prototype · [Historical lakehouse execution](https://github.com/RaulMermans/cortex-aion#enterprise-lakehouse--retailsur-v03) · [Architecture](https://github.com/RaulMermans/cortex-aion/blob/main/docs/ARCHITECTURE.md) |
-| **[HALO Control](https://github.com/RaulMermans/AMD-HALO-Control)** | Local compute control plane for resource-aware inference admission, model routing, runtime lifecycle and diagnostics. | Public architecture edition · [Physical workstation qualification](https://github.com/RaulMermans/AMD-HALO-Control#current-engineering-status) |
-| **[Virtual Insanity](https://github.com/RaulMermans/virtual-insanity)** | Bounded local agent runtime with programmatic tools, opt-in browser fixtures and isolated visual desktop interaction. | Experimental · [Python SDK](https://github.com/RaulMermans/virtual-insanity/blob/main/docs/SDK.md) · [Architecture](https://github.com/RaulMermans/virtual-insanity/blob/main/docs/ARCHITECTURE.md) |
-| **[IRIS OS](https://github.com/RaulMermans/IRIS-OS)** | Personal AI operating system with evidence-backed attention, scoped memory, specialist agents and governed actions. | Public architecture edition · [Desktop pilot status](https://github.com/RaulMermans/IRIS-OS#current-engineering-status) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/Reeprov">Reeprov</a></strong><br/><br/>
+Agent execution capture, boundary replay, divergence analysis and regression testing.<br/><br/>
+<sub>Public beta · <a href="https://reeprov-474583663492.europe-southwest1.run.app/dashboard">Studio</a> · <a href="https://www.npmjs.com/package/@reeprov/client">npm SDK</a></sub>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/applied-ai-operations">AAO</a></strong><br/><br/>
+Governed AI workflows with durable execution, tool authorization, human approvals and audit evidence.<br/><br/>
+<sub>Open source · <a href="https://applied-ai-operations-870674884609.europe-southwest1.run.app/studio">Studio</a> · <a href="https://github.com/RaulMermans/applied-ai-operations/releases/tag/v0.1.0-alpha.9">Alpha release</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/cortex-aion">Cortex Aion</a></strong><br/><br/>
+Azure-native lakehouse, semantic analytics and evidence-linked business investigations.<br/><br/>
+<sub>Active prototype · <a href="https://github.com/RaulMermans/cortex-aion#enterprise-lakehouse--retailsur-v03">Historical lakehouse execution</a> · <a href="https://github.com/RaulMermans/cortex-aion/blob/main/docs/ARCHITECTURE.md">Architecture</a></sub>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/AMD-HALO-Control">HALO Control</a></strong><br/><br/>
+Local compute control plane for resource-aware inference admission, model routing, runtime lifecycle and diagnostics.<br/><br/>
+<sub>Public architecture edition · <a href="https://github.com/RaulMermans/AMD-HALO-Control#current-engineering-status">Physical workstation qualification</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/virtual-insanity">Virtual Insanity</a></strong><br/><br/>
+Bounded local agent runtime with programmatic tools, opt-in browser fixtures and isolated visual desktop interaction.<br/><br/>
+<sub>Experimental · <a href="https://github.com/RaulMermans/virtual-insanity/blob/main/docs/SDK.md">Python SDK</a> · <a href="https://github.com/RaulMermans/virtual-insanity/blob/main/docs/ARCHITECTURE.md">Architecture</a></sub>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/IRIS-OS">IRIS OS</a></strong><br/><br/>
+Personal AI operating system with evidence-backed attention, scoped memory, specialist agents and governed actions.<br/><br/>
+<sub>Public architecture edition · <a href="https://github.com/RaulMermans/IRIS-OS#current-engineering-status">Desktop pilot status</a></sub>
+</td>
+</tr>
+</table>
 
 HALO Control and IRIS OS are public architectural showcases of private implementations.
 
@@ -38,3 +76,16 @@ HALO Control and IRIS OS are public architectural showcases of private implement
 - **AI systems:** local inference, agent orchestration, evaluation, observability and governed execution.
 - **Data platforms:** SQL, PySpark, Databricks, Delta Lake, PostgreSQL and semantic analytics.
 - **Software infrastructure:** Python, TypeScript, REST APIs, SDKs, React, Next.js, Azure, Docker and CI/CD.
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,azure,postgres,react,nextjs,nodejs,fastapi,django,docker,githubactions,git&amp;perline=12" alt="Python, TypeScript, Azure, PostgreSQL, React, Next.js, Node.js, FastAPI, Django, Docker, GitHub Actions, Git" />
+</div>
+
+## Engineering activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/RaulMermans/RaulMermans/activity-signal/activity-signal.svg?v=3" alt="Daily-generated GitHub contribution history with engineering milestones and verified upstream contributions" width="100%" />
+</div>
+
+<sub>Regenerated daily from GitHub contribution data. External pull-request milestones are verified historical merges.</sub>
+
