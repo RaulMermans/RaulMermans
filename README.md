@@ -14,17 +14,17 @@
 
 ### About
 
-I'm an **Applied AI Engineer** working at the intersection of software engineering, data and business operations.
+I'm an **Applied AI Engineer** building software at the intersection of artificial intelligence, data and business operations.
 
-I build internal applications and automation workflows, and independently develop AI agents, developer infrastructure, data products and decision-support systems. My background in business administration and ongoing Master's in Big Data inform how I approach technical problems: understand the operational need, design the right solution, implement it, and verify the outcome.
+My work spans agent infrastructure, local inference, governed automation, data platforms and decision-support systems. I design and implement the systems behind AI applications: how models access tools and data, how execution is controlled, and how results are evaluated and verified.
+
+I combine a background in business administration with graduate studies in Big Data and hands-on engineering.
 
 **Build the system. Test the behavior. Show the evidence.**
 
-I am particularly interested in Applied AI, Forward Deployed Engineering, AI Solutions Engineering and Data Engineering — roles that connect technical execution with real business problems.
-
 ---
 
-### Selected engineering projects
+### Selected projects
 
 <table>
 <tr>
@@ -38,7 +38,7 @@ Capture agent executions, replay recorded boundaries, investigate divergences an
 <td width="50%" valign="top">
 <strong><a href="https://github.com/RaulMermans/cortex-aion">Cortex Aion ↗</a></strong><br/>
 <strong>Enterprise data engineering &amp; semantic analytics</strong><br/><br/>
-Azure Databricks lakehouse and business investigation workspace. Documented historical run: 105,275 source transaction lines, 13 Delta tables, 5/5 quality checks; DocumentDB incident publishing tested in Azure.<br/><br/>
+Azure-native lakehouse and evidence-linked business investigation workspace. Documented historical run: 105,275 source transaction lines, 13 Delta tables and 5/5 quality checks; DocumentDB incident publishing tested in Azure.<br/><br/>
 <sub>Azure · PySpark · Spark SQL · Delta Lake · DocumentDB</sub><br/>
 <sub><a href="https://github.com/RaulMermans/cortex-aion/blob/main/README.md">Evidence &amp; scope</a> · Cloud-to-app integration in progress</sub>
 </td>
@@ -47,9 +47,9 @@ Azure Databricks lakehouse and business investigation workspace. Documented hist
 <td width="50%" valign="top">
 <strong><a href="https://github.com/RaulMermans/applied-ai-operations">AAO — Applied AI Operations ↗</a></strong><br/>
 <strong>Governed AI workflow execution</strong><br/><br/>
-TypeScript framework with durable runs, human approvals, tool authorization, recovery and audit evidence; delivered through an SDK, CLI and Studio.<br/><br/>
+Local-first TypeScript framework for durable workflows, tool authorization, human approvals, recovery and audit evidence. SDK, CLI and Studio share one runtime.<br/><br/>
 <sub>TypeScript · Node.js · Workflow orchestration · CI/CD</sub><br/>
-<sub><a href="https://github.com/RaulMermans/applied-ai-operations/blob/main/ARCHITECTURE.md">Architecture</a> · Open source</sub>
+<sub><a href="https://applied-ai-operations-870674884609.europe-southwest1.run.app/studio">Studio demo</a> · <a href="https://github.com/RaulMermans/applied-ai-operations/releases/tag/v0.1.0-alpha.9">GitHub alpha</a> · MIT</sub>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/RaulMermans/OpsTwin">OpsTwin ↗</a></strong><br/>
@@ -91,9 +91,22 @@ Accepted contributions to independent upstream projects:
 
 ---
 
+### Local AI & agent systems
+
+| Project | Focus | Public evidence / status |
+|---|---|---|
+| [HALO Control](https://github.com/RaulMermans/AMD-HALO-Control) | Local AI compute control plane, inference admission, model routing and resource governance | [Public architecture and physical pilot evidence](https://github.com/RaulMermans/AMD-HALO-Control/blob/main/docs/PROJECT_PROFILE.md) · Private implementation |
+| [Virtual Insanity](https://github.com/RaulMermans/virtual-insanity) | Bounded hybrid agent runtime with local inference, programmatic tools, opt-in fixture browser and isolated visual desktop | [Restricted experimental Python SDK](https://github.com/RaulMermans/virtual-insanity/blob/main/docs/SDK.md) · Public development · License pending |
+| [IRIS OS](https://github.com/RaulMermans/IRIS-OS) | Personal AI environment for context, memory, specialist-agent coordination and controlled actions | Public architecture edition · Private implementation |
+| Open VS Code Agent | Local coding agent, open-weight models, tool boundaries and reproducible evaluation | Private implementation · No public code link |
+
+HALO Control, IRIS OS and Open VS Code Agent have private implementations. Public architecture editions document the design and evidence without exposing private data or infrastructure.
+
+---
+
 ### Data, analytics & decision systems
 
-| Project | What it demonstrates | Evidence |
+| Project | Focus | Evidence |
 |---|---|---|
 | [DemandOS](https://github.com/RaulMermans/demand-OS) | Commerce ingestion, leakage-safe feature engineering, ML forecasting, backtesting and inventory-risk scoring | [Deployed MVP](https://demand-os-three.vercel.app/) · Synthetic data |
 | [BI Notebook Lab](https://github.com/RaulMermans/bi-notebook-lab) | Semantic modelling, DAX expression evaluation, filter context and execution-based exercises | [Live demo](https://raulmermans.github.io/bi-notebook-lab/) · 1,024 documented passing tests · 82/83 hand-verified conformance cases |
@@ -102,20 +115,7 @@ Accepted contributions to independent upstream projects:
 
 ---
 
-### Advanced engineering projects
-
-| Project | Focus | Public evidence / status |
-|---|---|---|
-| [HALO Control](https://github.com/RaulMermans/AMD-HALO-Control) | Local AI compute control plane, inference admission, model routing and resource governance | [Public architecture and physical pilot evidence](https://github.com/RaulMermans/AMD-HALO-Control/blob/main/docs/PROJECT_PROFILE.md) · Private implementation |
-| [Virtual Insanity](https://github.com/RaulMermans/virtual-insanity) | Bounded LangGraph agent runtime, local Ollama inference, isolated workspaces and allowlisted programmatic tools | Early public development · License approval pending · Browser and visual desktop adapters planned |
-| [IRIS OS](https://github.com/RaulMermans/IRIS-OS) | Personal AI environment for context, memory, specialist-agent coordination and controlled actions | Public architecture edition · Private implementation |
-| Open VS Code Agent | Local coding agent, open-weight models, tool boundaries and reproducible evaluation | Private implementation · No public code link |
-
-These are independent projects. Public architecture editions deliberately exclude private data, configuration and implementation details.
-
----
-
-### Technical capabilities
+### Engineering stack
 
 | Area | Technologies & practices |
 |---|---|
@@ -132,7 +132,7 @@ These are independent projects. Public architecture editions deliberately exclud
 
 ---
 
-### Hackathons & external recognition
+### Hackathons
 
 | Event | Project |
 |---|---|
@@ -147,7 +147,7 @@ These are independent projects. Public architecture editions deliberately exclud
 
 ---
 
-### Engineering, in motion
+### Engineering activity
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/RaulMermans/RaulMermans/activity-signal/activity-signal.svg?v=3" alt="Daily-generated GitHub contribution history with engineering milestones and verified upstream contributions" width="100%" />
