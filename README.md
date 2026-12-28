@@ -10,18 +10,48 @@
 
 I build AI systems that connect models, tools and data to reliable execution. My work spans agent infrastructure, reproducibility, local inference, governance and enterprise analytics.
 
-## Selected engineering work
+## Selected projects
 
-| Project | Engineering focus | Evidence |
-| :--- | :--- | :--- |
-| **[Reeprov](https://github.com/RaulMermans/Reeprov)** | Agent execution capture, boundary replay, divergence analysis and regression testing | [Studio](https://reeprov-474583663492.europe-southwest1.run.app/dashboard) · [npm SDK](https://www.npmjs.com/package/@reeprov/client) |
-| **[AAO](https://github.com/RaulMermans/applied-ai-operations)** | Governed AI workflows, durable execution, tool authorization and human approvals | [Studio](https://applied-ai-operations-870674884609.europe-southwest1.run.app/studio) · [Alpha release](https://github.com/RaulMermans/applied-ai-operations/releases/tag/v0.1.0-alpha.9) |
-| **[Cortex Aion](https://github.com/RaulMermans/cortex-aion)** | Azure-native lakehouse, semantic analytics and evidence-linked business investigations | [Architecture](https://github.com/RaulMermans/cortex-aion/blob/main/docs/ARCHITECTURE.md) · [Lakehouse execution](https://github.com/RaulMermans/cortex-aion#enterprise-lakehouse--retailsur-v03) |
-| **[HALO Control](https://github.com/RaulMermans/AMD-HALO-Control)** | Resource-aware local inference, model routing, runtime lifecycle and diagnostics | [Qualification status](https://github.com/RaulMermans/AMD-HALO-Control#current-engineering-status) |
-| **[Virtual Insanity](https://github.com/RaulMermans/virtual-insanity)** | Experimental bounded local agent runtime, programmatic tools and isolated desktop interaction | [Python SDK](https://github.com/RaulMermans/virtual-insanity/blob/main/docs/SDK.md) · [Architecture](https://github.com/RaulMermans/virtual-insanity/blob/main/docs/ARCHITECTURE.md) |
-| **[IRIS OS](https://github.com/RaulMermans/IRIS-OS)** | Personal AI operating system with evidence-backed attention, scoped memory and governed actions | [Desktop pilot status](https://github.com/RaulMermans/IRIS-OS#current-engineering-status) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/Reeprov">Reeprov</a></strong><br/><br/>
+Agent execution capture, boundary replay, divergence analysis and regression testing.<br/><br/>
+<sub>Public beta · <a href="https://reeprov-474583663492.europe-southwest1.run.app/dashboard">Studio</a> · <a href="https://www.npmjs.com/package/@reeprov/client">npm SDK</a></sub>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/applied-ai-operations">AAO</a></strong><br/><br/>
+Governed AI workflows with durable execution, tool authorization, human approvals and audit evidence.<br/><br/>
+<sub>Open source · <a href="https://applied-ai-operations-870674884609.europe-southwest1.run.app/studio">Studio</a> · <a href="https://github.com/RaulMermans/applied-ai-operations/releases/tag/v0.1.0-alpha.9">Alpha release</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/cortex-aion">Cortex Aion</a></strong><br/><br/>
+Azure-native lakehouse, semantic analytics and evidence-linked business investigations.<br/><br/>
+<sub>Active prototype · <a href="https://github.com/RaulMermans/cortex-aion#enterprise-lakehouse--retailsur-v03">Historical lakehouse execution</a> · <a href="https://github.com/RaulMermans/cortex-aion/blob/main/docs/ARCHITECTURE.md">Architecture</a></sub>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/AMD-HALO-Control">HALO Control</a></strong><br/><br/>
+Local compute control plane for resource-aware inference admission, model routing, runtime lifecycle and diagnostics.<br/><br/>
+<sub>Public architecture edition · <a href="https://github.com/RaulMermans/AMD-HALO-Control#current-engineering-status">Physical workstation qualification</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/virtual-insanity">Virtual Insanity</a></strong><br/><br/>
+Bounded local agent runtime with programmatic tools, opt-in browser fixtures and isolated visual desktop interaction.<br/><br/>
+<sub>Experimental · <a href="https://github.com/RaulMermans/virtual-insanity/blob/main/docs/SDK.md">Python SDK</a> · <a href="https://github.com/RaulMermans/virtual-insanity/blob/main/docs/ARCHITECTURE.md">Architecture</a></sub>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/RaulMermans/IRIS-OS">IRIS OS</a></strong><br/><br/>
+Personal AI operating system with evidence-backed attention, scoped memory, specialist agents and governed actions.<br/><br/>
+<sub>Public architecture edition · <a href="https://github.com/RaulMermans/IRIS-OS#current-engineering-status">Desktop pilot status</a></sub>
+</td>
+</tr>
+</table>
 
-<sub>Reeprov: public beta. AAO: open-source alpha. Cortex Aion: active prototype. HALO Control and IRIS OS: public architectural showcases of private implementations.</sub>
+HALO Control and IRIS OS are public architectural showcases of private implementations.
 
 ## Open-source contributions
 
@@ -30,6 +60,15 @@ I build AI systems that connect models, tools and data to reliable execution. My
 | [Lemonade](https://github.com/lemonade-sdk/lemonade/pull/3684) | Backend-specific configuration validation |
 | [OpenLIT](https://github.com/openlit/openlit/pull/1667) | LangGraph memory connector |
 | [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pull/200) | Correction to empty-string evaluation grader matches |
+
+## Repository ecosystem
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg" />
+  <img src="./assets/ecosystem-dark.svg" width="100%" alt="Applied AI engineering ecosystem: agent reliability, governed AI, and compute and data" />
+</picture>
+
+<sub>Curated engineering relationships, not runtime dependencies. <a href="https://www.gitskins.com/api/section/map-graph?username=raulmermans&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214883465%3Fu%3D7bc80832bfd88ac2c34f70d6c5ee301486112d71%26v%3D4&amp;mode=dark&amp;v=2026-11-11">Explore the live GitSkins map of all public repositories</a>.</sub>
 
 ## Additional work
 
@@ -43,6 +82,10 @@ I build AI systems that connect models, tools and data to reliable execution. My
 - **Data platforms:** SQL, PySpark, Databricks, Delta Lake, PostgreSQL and semantic analytics.
 - **Software infrastructure:** Python, TypeScript, REST APIs, SDKs, React, Next.js, Azure, Docker and CI/CD.
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,azure,postgres,react,nextjs,nodejs,fastapi,django,docker,githubactions,git&amp;perline=12" alt="Python, TypeScript, Azure, PostgreSQL, React, Next.js, Node.js, FastAPI, Django, Docker, GitHub Actions, Git" />
+</div>
+
 ## Engineering activity
 
 <div align="center">
@@ -51,19 +94,3 @@ I build AI systems that connect models, tools and data to reliable execution. My
 
 <sub>Regenerated daily from GitHub contribution data. External pull-request milestones are verified historical merges.</sub>
 
-<details>
-<summary>Explore the public repository map</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=raulmermans&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214883465%3Fu%3D7bc80832bfd88ac2c34f70d6c5ee301486112d71%26v%3D4&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=raulmermans&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214883465%3Fu%3D7bc80832bfd88ac2c34f70d6c5ee301486112d71%26v%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="A map of Raúl Mermans's public GitHub projects" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=raulmermans&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=raulmermans&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Programming languages represented on the repository map" />
-</picture>
-
-<sub>Live public repository visualization · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raulmermans">GitSkins</a>.</sub>
-
-</details>
