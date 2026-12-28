@@ -64,8 +64,8 @@ HALO Control and IRIS OS are public architectural showcases of private implement
 ## Repository ecosystem
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg" />
-  <img src="./assets/ecosystem-dark.svg" width="100%" alt="Applied AI engineering ecosystem: agent reliability, governed AI, and compute and data" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RaulMermans/RaulMermans/239dacb150478805ea98f20e70b6d831912b8eea/assets/ecosystem-light.svg" />
+  <img src="https://raw.githubusercontent.com/RaulMermans/RaulMermans/239dacb150478805ea98f20e70b6d831912b8eea/assets/ecosystem-dark.svg" width="100%" alt="Applied AI engineering ecosystem: agent reliability, governed AI, and compute and data" />
 </picture>
 
 <sub>Curated engineering relationships, not runtime dependencies. <a href="https://www.gitskins.com/api/section/map-graph?username=raulmermans&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214883465%3Fu%3D7bc80832bfd88ac2c34f70d6c5ee301486112d71%26v%3D4&amp;mode=dark&amp;v=2026-11-11">Explore the live GitSkins map of all public repositories</a>.</sub>
