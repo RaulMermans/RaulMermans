@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="355" viewBox="0 0 880 355" role="img" aria-labelledby="title desc">
+<title id="title">Applied AI engineering ecosystem</title>
+<desc id="desc">Seven curated repositories grouped into three engineering disciplines: agent reliability, governed AI, and compute and data. Connections indicate thematic alignment, not runtime dependencies.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  .flow { stroke-dasharray: 4 15; animation: flow 12s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -76; } }
+  @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+</style>
+<rect x="1" y="1" width="878" height="353" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<g fill="none" stroke="#9aadb7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M440 75 V98 H156 V120"/><path d="M440 75 V120"/><path d="M440 75 V98 H724 V120"/></g>
+<g fill="none" stroke="#087f78" stroke-width="2" opacity=".8" stroke-linecap="round" class="flow"><path d="M440 75 V98 H156 V120"/><path d="M440 75 V120"/><path d="M440 75 V98 H724 V120"/></g>
+<rect x="320" y="20" width="240" height="55" rx="8" fill="#eaf3f3" stroke="#9aadb7"/>
+<text x="440" y="43" fill="#1f2328" text-anchor="middle" font-size="17" font-weight="650">Applied AI systems</text>
+<text x="440" y="60" fill="#57606a" text-anchor="middle" font-size="11.5">Engineering disciplines</text>
+<g>
+<rect x="24" y="120" width="264" height="208" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="156" cy="120" r="3" fill="#087f78"/>
+<text x="40" y="145" fill="#087f78" font-size="13" font-weight="650">Agent reliability</text>
+<path d="M40 158 H272" stroke="#d0d7de"/>
+<g><circle cx="43" cy="180" r="2.6" fill="#087f78"/><text x="54" y="185" fill="#1f2328" font-weight="600" font-size="14.5">Reeprov</text><text x="54" y="202" fill="#57606a" font-size="11.5">Execution replay &amp; regression</text></g>
+<g><circle cx="43" cy="227" r="2.6" fill="#087f78"/><text x="54" y="232" fill="#1f2328" font-weight="600" font-size="14.5">Moody Blues</text><text x="54" y="249" fill="#57606a" font-size="11.5">Fault injection &amp; evaluation</text></g>
+</g>
+<g>
+<rect x="308" y="120" width="264" height="208" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="440" cy="120" r="3" fill="#087f78"/>
+<text x="324" y="145" fill="#087f78" font-size="13" font-weight="650">Governed AI</text>
+<path d="M324 158 H556" stroke="#d0d7de"/>
+<g><circle cx="327" cy="180" r="2.6" fill="#087f78"/><text x="338" y="185" fill="#1f2328" font-weight="600" font-size="14.5">AAO</text><text x="338" y="202" fill="#57606a" font-size="11.5">Policy &amp; workflow execution</text></g>
+<g><circle cx="327" cy="227" r="2.6" fill="#087f78"/><text x="338" y="232" fill="#1f2328" font-weight="600" font-size="14.5">IRIS OS</text><text x="338" y="249" fill="#57606a" font-size="11.5">Memory &amp; specialist agents</text></g>
+</g>
+<g>
+<rect x="592" y="120" width="264" height="208" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="724" cy="120" r="3" fill="#087f78"/>
+<text x="608" y="145" fill="#087f78" font-size="13" font-weight="650">Compute & data</text>
+<path d="M608 158 H840" stroke="#d0d7de"/>
+<g><circle cx="611" cy="180" r="2.6" fill="#087f78"/><text x="622" y="185" fill="#1f2328" font-weight="600" font-size="14.5">HALO Control</text><text x="622" y="202" fill="#57606a" font-size="11.5">Local inference control</text></g>
+<g><circle cx="611" cy="227" r="2.6" fill="#087f78"/><text x="622" y="232" fill="#1f2328" font-weight="600" font-size="14.5">Virtual Insanity</text><text x="622" y="249" fill="#57606a" font-size="11.5">Bounded agent runtime</text></g>
+<g><circle cx="611" cy="274" r="2.6" fill="#087f78"/><text x="622" y="279" fill="#1f2328" font-weight="600" font-size="14.5">Cortex Aion</text><text x="622" y="296" fill="#57606a" font-size="11.5">Lakehouse &amp; analytics</text></g>
+</g>
+</svg>
