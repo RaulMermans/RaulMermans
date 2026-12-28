@@ -2,7 +2,7 @@
 
   <img src="./hero.gif" alt="Raúl Mermans — AI Engineer. Intelligence, Engineered. An animated constellation of connected systems." width="100%" />
 
-  <p><strong>Applied AI Engineer · Agent Infrastructure · Data Systems</strong></p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3400&amp;pause=1100&amp;color=7CE6E4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=APPLIED+AI+ENGINEER+%2F%2F+AGENT+SYSTEMS%3BDATA+ENGINEERING+%2F%2F+DECISION+INTELLIGENCE%3BLOCAL+INFERENCE+%2F%2F+GOVERNED+EXECUTION" alt="Applied AI Engineer, Agent Systems, Data Engineering and Decision Intelligence" />
 
   <p><a href="https://www.raulmermans.com/en/">Portfolio</a> · <a href="https://www.linkedin.com/in/raulmermans/">LinkedIn</a> · <a href="https://github.com/RaulMermans?tab=repositories">All repositories</a></p>
 
