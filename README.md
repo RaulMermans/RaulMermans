@@ -2,17 +2,13 @@
 
   <img src="./hero.gif" alt="Raúl Mermans — AI Engineer. Intelligence, Engineered. An animated constellation of connected systems." width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3400&amp;pause=1100&amp;color=7CE6E4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=APPLIED+AI+ENGINEER+%2F%2F+AGENT+SYSTEMS%3BDATA+ENGINEERING+%2F%2F+DECISION+INTELLIGENCE%3BLOCAL+INFERENCE+%2F%2F+GOVERNED+EXECUTION" alt="Applied AI Engineer, Agent Systems, Data Engineering and Decision Intelligence" />
+  <p><strong>Applied AI Engineer · Agent Infrastructure · Data Systems</strong></p>
 
-  <p>
-    <a href="https://www.raulmermans.com/en/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/raulmermans/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/RaulMermans?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-1D2C4A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="All repositories" /></a>
-  </p>
+  <p><a href="https://www.raulmermans.com/en/">Portfolio</a> · <a href="https://www.linkedin.com/in/raulmermans/">LinkedIn</a> · <a href="https://github.com/RaulMermans?tab=repositories">All repositories</a></p>
 
 </div>
 
-I design and build AI infrastructure, governed agent systems and data platforms. My work focuses on reliable execution, observable behavior, local inference and evidence-backed decision-making.
+I build AI systems that connect models, tools and data to reliable execution. My work spans agent infrastructure, reproducibility, local inference, governance and enterprise analytics.
 
 ## Selected projects
 
@@ -64,6 +60,20 @@ HALO Control and IRIS OS are public architectural showcases of private implement
 | [Lemonade](https://github.com/lemonade-sdk/lemonade/pull/3684) | Backend-specific configuration validation |
 | [OpenLIT](https://github.com/openlit/openlit/pull/1667) | LangGraph memory connector |
 | [OpenJudge](https://github.com/agentscope-ai/OpenJudge/pull/200) | Correction to empty-string evaluation grader matches |
+
+## Repository ecosystem
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=raulmermans&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214883465%3Fu%3D7bc80832bfd88ac2c34f70d6c5ee301486112d71%26v%3D4&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=raulmermans&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214883465%3Fu%3D7bc80832bfd88ac2c34f70d6c5ee301486112d71%26v%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="A map of Raúl Mermans's public GitHub projects" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=raulmermans&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=raulmermans&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Programming languages represented on the repository map" />
+</picture>
+
+<sub>Live public repository visualization · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raulmermans">GitSkins</a>.</sub>
 
 ## Additional work
 
