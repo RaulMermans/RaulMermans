@@ -32,7 +32,7 @@
 <g>
 <rect x="592" y="120" width="264" height="208" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="724" cy="120" r="3" fill="#087f78"/>
-<text x="608" y="145" fill="#087f78" font-size="13" font-weight="650">Compute & data</text>
+<text x="608" y="145" fill="#087f78" font-size="13" font-weight="650">Compute &amp; data</text>
 <path d="M608 158 H840" stroke="#d0d7de"/>
 <g><circle cx="611" cy="180" r="2.6" fill="#087f78"/><text x="622" y="185" fill="#1f2328" font-weight="600" font-size="14.5">HALO Control</text><text x="622" y="202" fill="#57606a" font-size="11.5">Local inference control</text></g>
 <g><circle cx="611" cy="227" r="2.6" fill="#087f78"/><text x="622" y="232" fill="#1f2328" font-weight="600" font-size="14.5">Virtual Insanity</text><text x="622" y="249" fill="#57606a" font-size="11.5">Bounded agent runtime</text></g>
