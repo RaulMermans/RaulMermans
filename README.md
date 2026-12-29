@@ -4,7 +4,11 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3400&amp;pause=1100&amp;color=7CE6E4&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=APPLIED+AI+ENGINEER+%2F%2F+AGENT+SYSTEMS%3BDATA+ENGINEERING+%2F%2F+DECISION+INTELLIGENCE%3BLOCAL+INFERENCE+%2F%2F+GOVERNED+EXECUTION" alt="Applied AI Engineer, Agent Systems, Data Engineering and Decision Intelligence" />
 
-  <p><a href="https://www.raulmermans.com/en/">Portfolio</a> · <a href="https://www.linkedin.com/in/raulmermans/">LinkedIn</a> · <a href="https://github.com/RaulMermans?tab=repositories">All repositories</a></p>
+  <p>
+    <a href="https://www.raulmermans.com/en/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=7CE6E4" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/raulmermans/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/RaulMermans?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1D2C4A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="All repositories" /></a>
+  </p>
 
 </div>
 
